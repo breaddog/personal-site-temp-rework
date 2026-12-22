@@ -46,7 +46,10 @@
                 <!-- Circles which link to basic urls -->
                 <div class="circles d-flex justify-content-between w-100">
                     <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/tienfoong/">
+                    <a
+                        class="circle-link"
+                        href="https://www.linkedin.com/in/tienfoong/"
+                    >
                         <div class="circle d-flex m-3">
                             <!-- Add an icon here -->
                             <i class="fa-brands fa-linkedin m-auto"></i>
@@ -54,7 +57,7 @@
                     </a>
 
                     <!-- GitHub -->
-                    <a href="https://github.com/breaddog">
+                    <a class="circle-link" href="https://github.com/breaddog">
                         <div class="circle d-flex p-2 m-3">
                             <!-- Add an icon here -->
                             <i class="fa-brands fa-github m-auto"></i>
@@ -62,7 +65,7 @@
                     </a>
 
                     <!-- Mail -->
-                    <a href="mailto:me@tienfoong.com">
+                    <a class="circle-link" href="mailto:me@tienfoong.com">
                         <div class="circle d-flex p-2 m-3">
                             <!-- Add an icon here -->
                             <i class="fa-solid fa-envelope m-auto"></i>
@@ -78,5 +81,11 @@
             integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
             crossorigin="anonymous"
         ></script>
+
+        <!-- Always start at the top on load/reload (browsers otherwise restore the old scroll position) -->
+        <script>
+            history.scrollRestoration = "manual";
+            window.addEventListener("load", () => window.scrollTo(0, 0));
+        </script>
     </body>
 </html>
