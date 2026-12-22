@@ -53,6 +53,10 @@ section {
     }
 }
 
+.circle-link {
+    text-decoration: none;
+}
+
 /* Hover on the wrapping <a> (the whole hit area), not just the div */
 .circle-link:hover .circle,
 .circle-link:focus-visible .circle {
