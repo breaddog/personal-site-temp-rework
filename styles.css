@@ -1,0 +1,78 @@
+/* Site Black Background */
+:root {
+    --site-black: #282b2d;
+    --site-grey: #e3e3e3;
+
+    --circle-size: 55px;
+}
+
+* {
+    color: var(--site-grey);
+}
+
+/* #region Colours */
+.site-black {
+    background-color: var(--site-black);
+}
+/* #endregion Colours */
+
+/* #region Fonts */
+h1 {
+    font-size: 3rem;
+}
+
+/* #endregion Fonts */
+
+/* #region Stylings */
+
+section {
+    background: url("./public/subtle-prism-black.svg");
+    background-repeat: repeat-y;
+    overflow-x: clip; /* hidden would make section a scroll container and break sticky */
+}
+
+.main-details {
+    max-width: 340px;
+    margin: auto;
+    margin-top: 20%;
+}
+
+.circle {
+    color: var(--site-grey);
+    border-radius: 50%;
+    border: 1px solid var(--site-grey);
+    height: var(--circle-size);
+    width: var(--circle-size);
+    text-align: center;
+    vertical-align: center;
+
+    i {
+        font-size: 1.5rem;
+    }
+
+    /* 
+        Each circle has a:
+        - hover box shadow effect
+        - Slight increase in scale
+    */
+    &:hover {
+        animation: circle-hover 0.3s ease-in-out forwards;
+    }
+}
+
+@keyframes circle-hover {
+    to {
+        box-shadow: 0 0 10px var(--site-grey);
+        transform: scale(1.1);
+    }
+}
+/* #endregion Stylings */
+
+/* #region Smaller Screen Sizes */
+
+/* For tablets, we will have the main section sticky */
+@media screen and (max-width: 768px) {
+    .main-details {
+        margin-top: 45%;
+    }
+}
